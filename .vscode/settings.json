@@ -1,0 +1,84 @@
+{
+  "hediet.vscode-drawio.customLibraries": [
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC AI",
+      "file": "${workspaceFolder}/libraries/HWC AI.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Analytics",
+      "file": "${workspaceFolder}/libraries/HWC Analytics.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Business Applications",
+      "file": "${workspaceFolder}/libraries/HWC Business Applications.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Compute",
+      "file": "${workspaceFolder}/libraries/HWC Compute.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Containers & Middleware",
+      "file": "${workspaceFolder}/libraries/HWC Containers & Middleware.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Content Delivery & Edge Computing",
+      "file": "${workspaceFolder}/libraries/HWC Content Delivery & Edge Computing.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Databases",
+      "file": "${workspaceFolder}/libraries/HWC Databases.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Developer Services",
+      "file": "${workspaceFolder}/libraries/HWC Developer Services.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC General",
+      "file": "${workspaceFolder}/libraries/HWC General.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Groups",
+      "file": "${workspaceFolder}/libraries/HWC Groups.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Huawei Cloud Stack",
+      "file": "${workspaceFolder}/libraries/HWC Huawei Cloud Stack.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Media Services",
+      "file": "${workspaceFolder}/libraries/HWC Media Services.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Migration & O&M Management",
+      "file": "${workspaceFolder}/libraries/HWC Migration & O&M Management.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Networking",
+      "file": "${workspaceFolder}/libraries/HWC Networking.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Security",
+      "file": "${workspaceFolder}/libraries/HWC Security.xml"
+    },
+    {
+      "entryId": "hwc-shapes",
+      "libName": "HWC Storage",
+      "file": "${workspaceFolder}/libraries/HWC Storage.xml"
+    }
+  ]
+}
