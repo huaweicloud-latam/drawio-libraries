@@ -1,0 +1,1706 @@
+{
+  "title_fixes": {
+    "Cloud Application Egine (CAE)": "Cloud Application Engine (CAE)",
+    "Log Tank Servce (LTS)": "Log Tank Service (LTS)",
+    "Data Encryption Worshop (DEW)": "Data Encryption Workshop (DEW)",
+    "FGPA Accelerated Cloud Server (FACS)": "FPGA Accelerated Cloud Server (FACS)"
+  },
+  "categories": {
+    "AI": [
+      {
+        "title": "AgentArts",
+        "file": "AgentArts.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Card OCR",
+        "file": "Card OCR.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Celebrity Recognition (ROC)",
+        "file": "Celebrity Recognition (ROC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Content Moderation",
+        "file": "Content Moderation.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Conversational Bot Service (CBS) (deprecated)",
+        "file": "Conversational Bot Service (CBS) (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Domain OCR",
+        "file": "Domain OCR.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "EIHealth",
+        "file": "EIHealth.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Face Recognition Service (FRS)",
+        "file": "Face Recognition Service (FRS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "General OCR",
+        "file": "General OCR.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Graph Engine Service (GES)",
+        "file": "Graph Engine Service (GES).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Huawei HiLens (HiLens)",
+        "file": "Huawei HiLens (HiLens).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Identity Verification Solution (IVS)",
+        "file": "Identity Verification Solution (IVS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Image Recognition",
+        "file": "Image Recognition.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Image Search",
+        "file": "Image Search.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Image Tagging",
+        "file": "Image Tagging.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Intelligent PhoneBot (deprecated)",
+        "file": "Intelligent PhoneBot (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Intelligent Quality Inspection Speech Analysis (CBSSA) (deprecated)",
+        "file": "Intelligent Quality Inspection Speech Analysis (CBSSA) (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Intelligent Voice Assistant (CBSC) (deprecated)",
+        "file": "Intelligent Voice Assistant (CBSC) (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Long Audio Transcription (ASRC)",
+        "file": "Long Audio Transcription (ASRC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "MaaS",
+        "file": "MaaS.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "ModelArts",
+        "file": "ModelArts.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Moderation (Image)",
+        "file": "Moderation (Image).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Moderation (Text)",
+        "file": "Moderation (Text).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "NLP Customization (NLPC)",
+        "file": "NLP Customization (NLPC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "NLP Fundamentals (NLPF)",
+        "file": "NLP Fundamentals (NLPF).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "NLP Language Generation (NLPG)",
+        "file": "NLP Language Generation (NLPG).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "NLP Language Understanding (NLPU)",
+        "file": "NLP Language Understanding (NLPU).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Optical Character Recognition (OCR)",
+        "file": "Optical Character Recognition (OCR).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "PanguLargeModels",
+        "file": "PanguLargeModels.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Question Answering Bot (QABot) (deprecated)",
+        "file": "Question Answering Bot (QABot) (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Real-time Automatic Speech Recognition (RASR)",
+        "file": "Real-time Automatic Speech Recognition (RASR).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Receipt OCR",
+        "file": "Receipt OCR.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Recommender System (RES)",
+        "file": "Recommender System (RES).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Short Sentence Recognition",
+        "file": "Short Sentence Recognition.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Smart OCR",
+        "file": "Smart OCR.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Speech Interaction Service (SIS)",
+        "file": "Speech Interaction Service (SIS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Text to Speech (TTS)",
+        "file": "Text to Speech (TTS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Video Content Moderation (VCM)",
+        "file": "Video Content Moderation (VCM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Video Intelligent Analysis Service",
+        "file": "Video Intelligent Analysis Service.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Analytics": [
+      {
+        "title": "AI DataLake",
+        "file": "AI DataLake.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Search Service (CSS)",
+        "file": "Cloud Search Service (CSS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Stream Service (CS)",
+        "file": "Cloud Stream Service (CS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CloudTable",
+        "file": "CloudTable.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Ingestion Service (DIS)",
+        "file": "Data Ingestion Service (DIS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Lake Insight (DLI)",
+        "file": "Data Lake Insight (DLI).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Lake Visualization (DLV)",
+        "file": "Data Lake Visualization (DLV).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Warehouse Service (DWS)",
+        "file": "Data Warehouse Service (DWS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "DataArts Fabric",
+        "file": "DataArts Fabric.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "DataArts Insight (Modern BI)",
+        "file": "DataArts Insight (Modern BI).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "DataArts Studio",
+        "file": "DataArts Studio.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "KooSearch",
+        "file": "KooSearch.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "LakeFormation",
+        "file": "LakeFormation.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "MapReduce Service (MRS)",
+        "file": "MapReduce Service (MRS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Trusted Intelligent Computing Service (TICS)",
+        "file": "Trusted Intelligent Computing Service (TICS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Business Applications": [
+      {
+        "title": "CloudSite",
+        "file": "CloudSite.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Customer Engagement Center (CEC)",
+        "file": "Customer Engagement Center (CEC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Domains",
+        "file": "Domains.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Edge Data Center Management",
+        "file": "Edge Data Center Management.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Enterprise Self-Service Management (ESM)",
+        "file": "Enterprise Self-Service Management (ESM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "FlexusMeeting",
+        "file": "FlexusMeeting.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Global SIM Link (GSL)",
+        "file": "Global SIM Link (GSL).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Huawei Cloud Meeting",
+        "file": "Huawei Cloud Meeting.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "HUAWEI CLOUD WeLink",
+        "file": "HUAWEI CLOUD WeLink.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "InnoStage Workbench (HaydnCSF)",
+        "file": "InnoStage Workbench (HaydnCSF).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "IoT Analytics",
+        "file": "IoT Analytics.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "IoT Device Access (IoTDA)",
+        "file": "IoT Device Access (IoTDA).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "IoT Device Management (IoTDM)",
+        "file": "IoT Device Management (IoTDM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "KooDrive",
+        "file": "KooDrive.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "KooMessage",
+        "file": "KooMessage.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Message & SMS",
+        "file": "Message & SMS.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Private Number",
+        "file": "Private Number.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "ROMA Connect",
+        "file": "ROMA Connect.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Trademark",
+        "file": "Trademark.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Voice Call",
+        "file": "Voice Call.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Workspace",
+        "file": "Workspace.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Compute": [
+      {
+        "title": "Auto Scaling",
+        "file": "Auto Scaling.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Bare Metal Server (BMS)",
+        "file": "Bare Metal Server (BMS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Data Center (CloudDC)",
+        "file": "Cloud Data Center (CloudDC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Phone Host (CPH)",
+        "file": "Cloud Phone Host (CPH).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Dedicated Cloud (DeC)",
+        "file": "Dedicated Cloud (DeC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Dedicated Computing Cluster (DCC)",
+        "file": "Dedicated Computing Cluster (DCC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Dedicated Host (DeH)",
+        "file": "Dedicated Host (DeH).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Elastic Cloud Server (ECS)",
+        "file": "Elastic Cloud Server (ECS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "FlexusL",
+        "file": "FlexusL.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "FlexusX",
+        "file": "FlexusX.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "FPGA Accelerated Cloud Server (FACS)",
+        "file": "FPGA Accelerated Cloud Server (FACS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "FunctionGraph",
+        "file": "FunctionGraph.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "GPU Accelerated Cloud Server (GACS)",
+        "file": "GPU Accelerated Cloud Server (GACS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Huawei Cloud EulerOS",
+        "file": "Huawei Cloud EulerOS.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Huawei Cloud Flexus",
+        "file": "Huawei Cloud Flexus.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Image Management Service (IMS)",
+        "file": "Image Management Service (IMS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "KooPhone",
+        "file": "KooPhone.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Containers & Middleware": [
+      {
+        "title": "API Gateway (APIG)",
+        "file": "API Gateway (APIG).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Application Service Mesh (ASM)",
+        "file": "Application Service Mesh (ASM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CCE Autopilot",
+        "file": "CCE Autopilot.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Container Engine (CCE)",
+        "file": "Cloud Container Engine (CCE).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Container Instance (CCI)",
+        "file": "Cloud Container Instance (CCI).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Service Engine (CSE)",
+        "file": "Cloud Service Engine (CSE).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Distributed Cache Service (DCS) for Memcached (deprecated)",
+        "file": "Distributed Cache Service (DCS) for Memcached (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Distributed Message Service (DMS)",
+        "file": "Distributed Message Service (DMS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Distributed Message Service (DMS) for Kafka",
+        "file": "Distributed Message Service (DMS) for Kafka.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Distributed Message Service (DMS) for RabbitMQ",
+        "file": "Distributed Message Service (DMS) for RabbitMQ.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Distributed Message Service (DMS) for RocketMQ",
+        "file": "Distributed Message Service (DMS) for RocketMQ.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "EventGrid (EG)",
+        "file": "EventGrid (EG).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "FlexusCCI",
+        "file": "FlexusCCI.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Intelligent EdgeFabric (IEF)",
+        "file": "Intelligent EdgeFabric (IEF).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Multi-Site High Availability Service (MAS)",
+        "file": "Multi-Site High Availability Service (MAS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "SoftWare Repository for Container (SWR)",
+        "file": "SoftWare Repository for Container (SWR).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Ubiquitous Cloud Native Service (UCS)",
+        "file": "Ubiquitous Cloud Native Service (UCS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Content Delivery & Edge Computing": [
+      {
+        "title": "CloudPond",
+        "file": "CloudPond.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Content Delivery Network (CDN)",
+        "file": "Content Delivery Network (CDN).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Intelligent Edge Cloud (IEC)",
+        "file": "Intelligent Edge Cloud (IEC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Whole Site Acceleration (WSA)",
+        "file": "Whole Site Acceleration (WSA).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Databases": [
+      {
+        "title": "Data Admin Service (DAS)",
+        "file": "Data Admin Service (DAS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Replication Service (DRS)",
+        "file": "Data Replication Service (DRS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Database and Application Migration UGO",
+        "file": "Database and Application Migration UGO.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Distributed Cache Service (DCS)",
+        "file": "Distributed Cache Service (DCS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Distributed Database Middleware (DDM)",
+        "file": "Distributed Database Middleware (DDM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Document Database Service (DDS)",
+        "file": "Document Database Service (DDS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "GaussDB",
+        "file": "GaussDB.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "GeminiDB",
+        "file": "GeminiDB.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "GeminiDB for Cassandra",
+        "file": "GeminiDB for Cassandra.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "GeminiDB for Influx",
+        "file": "GeminiDB for Influx.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "GeminiDB for Mongo",
+        "file": "GeminiDB for Mongo.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "GeminiDB for Redis",
+        "file": "GeminiDB for Redis.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Huawei Cloud Flexus RDS",
+        "file": "Huawei Cloud Flexus RDS.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "RDS for MariaDB",
+        "file": "RDS for MariaDB.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "RDS for MySQL",
+        "file": "RDS for MySQL.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "RDS for PostgreSQL",
+        "file": "RDS for PostgreSQL.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "RDS for SQL Server",
+        "file": "RDS for SQL Server.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Relational Database Service (RDS)",
+        "file": "Relational Database Service (RDS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "TaurusDB",
+        "file": "TaurusDB.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Developer Services": [
+      {
+        "title": "AppGallery Connect",
+        "file": "AppGallery Connect.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Application Engine (CAE)",
+        "file": "Cloud Application Engine (CAE).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts",
+        "file": "CodeArts.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Agent",
+        "file": "CodeArts Agent.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Artifact",
+        "file": "CodeArts Artifact.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Board",
+        "file": "CodeArts Board.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Build",
+        "file": "CodeArts Build.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Check",
+        "file": "CodeArts Check.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Defect",
+        "file": "CodeArts Defect.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Deploy",
+        "file": "CodeArts Deploy.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Governance",
+        "file": "CodeArts Governance.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts IDE",
+        "file": "CodeArts IDE.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts IDE Online",
+        "file": "CodeArts IDE Online.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Link",
+        "file": "CodeArts Link.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Modeling",
+        "file": "CodeArts Modeling.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts PerfTest",
+        "file": "CodeArts PerfTest.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Pipeline",
+        "file": "CodeArts Pipeline.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Release",
+        "file": "CodeArts Release.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Repo",
+        "file": "CodeArts Repo.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Req",
+        "file": "CodeArts Req.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts TestPlan",
+        "file": "CodeArts TestPlan.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "HMS Core",
+        "file": "HMS Core.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Huawei Cloud Astro Zero",
+        "file": "Huawei Cloud Astro Zero.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Mirrors",
+        "file": "Mirrors.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "ServiceStage",
+        "file": "ServiceStage.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Huawei Cloud Stack": [
+      {
+        "title": "Huawei Cloud Stack",
+        "file": "Huawei Cloud Stack.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Media Services": [
+      {
+        "title": "Industry Video Management Service (IVM)",
+        "file": "Industry Video Management Service (IVM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Live",
+        "file": "Live.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Media Processing Center (MPC)",
+        "file": "Media Processing Center (MPC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "MetaStudio",
+        "file": "MetaStudio.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "SparkRTC",
+        "file": "SparkRTC.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Video on Demand (VOD)",
+        "file": "Video on Demand (VOD).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Migration & O&M Management": [
+      {
+        "title": "Application Operations Management (AOM)",
+        "file": "Application Operations Management (AOM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Application Performance Management (APM)",
+        "file": "Application Performance Management (APM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Data Migration (CDM)",
+        "file": "Cloud Data Migration (CDM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Eye",
+        "file": "Cloud Eye.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Operations Center (COC)",
+        "file": "Cloud Operations Center (COC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Trace Service (CTS)",
+        "file": "Cloud Trace Service (CTS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Config",
+        "file": "Config.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "IAM Identity Center",
+        "file": "IAM Identity Center.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Identity and Access Management (IAM)",
+        "file": "Identity and Access Management (IAM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Log Tank Service (LTS)",
+        "file": "Log Tank Service (LTS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "MgC Agent",
+        "file": "MgC Agent.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Migration Center (MgC)",
+        "file": "Migration Center (MgC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Object Storage Migration Service (OMS)",
+        "file": "Object Storage Migration Service (OMS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "OneAccess",
+        "file": "OneAccess.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Optimization Advisor (OA)",
+        "file": "Optimization Advisor (OA).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Organizations",
+        "file": "Organizations.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Resource Access Manager (RAM)",
+        "file": "Resource Access Manager (RAM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Resource Formation Service (RFS)",
+        "file": "Resource Formation Service (RFS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Resource Governance Center (RGC)",
+        "file": "Resource Governance Center (RGC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Server Migration Service (SMS)",
+        "file": "Server Migration Service (SMS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Simple Message Notification (SMN)",
+        "file": "Simple Message Notification (SMN).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Tag Management Service (TMS)",
+        "file": "Tag Management Service (TMS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Networking": [
+      {
+        "title": "Cloud Connect",
+        "file": "Cloud Connect.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Direct Connect",
+        "file": "Direct Connect.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Domain Name Service (DNS)",
+        "file": "Domain Name Service (DNS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Elastic IP (EIP)",
+        "file": "Elastic IP (EIP).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Elastic Load Balance (ELB)",
+        "file": "Elastic Load Balance (ELB).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Enterprise Router",
+        "file": "Enterprise Router.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Enterprise Switch",
+        "file": "Enterprise Switch.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Global Accelerator",
+        "file": "Global Accelerator.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "NAT Gateway (NAT)",
+        "file": "NAT Gateway (NAT).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Virtual Private Cloud (VPC)",
+        "file": "Virtual Private Cloud (VPC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Virtual Private Network (VPN)",
+        "file": "Virtual Private Network (VPN).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "VPC Endpoint (VPCEP)",
+        "file": "VPC Endpoint (VPCEP).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Security": [
+      {
+        "title": "Advanced Anti-DDoS (AAD) (deprecated)",
+        "file": "Advanced Anti-DDoS (AAD) (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Anti-DDoS Service (AAD)",
+        "file": "Anti-DDoS Service (AAD).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Blockchain Service (BCS)",
+        "file": "Blockchain Service (BCS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Bastion Host (CBH)",
+        "file": "Cloud Bastion Host (CBH).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Certificate & Manager (CCM)",
+        "file": "Cloud Certificate & Manager (CCM).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Firewall (CFW)",
+        "file": "Cloud Firewall (CFW).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "CodeArts Inspector",
+        "file": "CodeArts Inspector.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Encryption Workshop (DEW)",
+        "file": "Data Encryption Workshop (DEW).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Security Center (DSC)",
+        "file": "Data Security Center (DSC).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Database Security Service (DBSS)",
+        "file": "Database Security Service (DBSS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Edge Security (EdgeSec)",
+        "file": "Edge Security (EdgeSec).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Host Security Service (HSS)",
+        "file": "Host Security Service (HSS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Key Management Service (KMS)",
+        "file": "Key Management Service (KMS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Managed Detection and Response (MDR)",
+        "file": "Managed Detection and Response (MDR).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Network Detection and Response (NDR)",
+        "file": "Network Detection and Response (NDR).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "SecMaster",
+        "file": "SecMaster.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Web Application Firewall (WAF)",
+        "file": "Web Application Firewall (WAF).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "Storage": [
+      {
+        "title": "Business Recovery Service (BRS)",
+        "file": "Business Recovery Service (BRS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Backup and Recovery (CBR)",
+        "file": "Cloud Backup and Recovery (CBR).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Cloud Server Backup Service (CSBS) (deprecated)",
+        "file": "Cloud Server Backup Service (CSBS) (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Data Express Service (DES)",
+        "file": "Data Express Service (DES).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Dedicated Distributed Storage Service (DSS)",
+        "file": "Dedicated Distributed Storage Service (DSS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Elastic Volume Service (EVS)",
+        "file": "Elastic Volume Service (EVS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Object Storage Service (OBS)",
+        "file": "Object Storage Service (OBS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Scalable File Service (SFS)",
+        "file": "Scalable File Service (SFS).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Scalable File Service Turbo (SFS Turbo)",
+        "file": "Scalable File Service Turbo (SFS Turbo).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Volume Backup Service (VBS) (deprecated)",
+        "file": "Volume Backup Service (VBS) (deprecated).svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ],
+    "General": [
+      {
+        "title": "Database",
+        "file": "Database.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Firewall",
+        "file": "Firewall.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Generic Cloud",
+        "file": "Generic Cloud.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Internet",
+        "file": "Internet.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Laptop",
+        "file": "Laptop.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Mobile Device",
+        "file": "Mobile Device.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Office",
+        "file": "Office.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "On-Premises Data Center",
+        "file": "On-Premises Data Center.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Router",
+        "file": "Router.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Server",
+        "file": "Server.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Storage",
+        "file": "Storage.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "User",
+        "file": "User.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      },
+      {
+        "title": "Users",
+        "file": "Users.svg",
+        "w": 40.0,
+        "h": 40,
+        "aspect": "fixed"
+      }
+    ]
+  }
+}

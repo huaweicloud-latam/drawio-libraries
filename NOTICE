@@ -1,0 +1,18 @@
+NOTICE
+
+Icon artwork and service names are © Huawei Technologies Co., Ltd. / Huawei
+Cloud — except the 13 original icons in the General category (Internet,
+On-Premises Data Center, User, Users, Office, Laptop, Mobile Device, Server,
+Router, Firewall, Database, Storage, Generic Cloud), which are original artwork
+created for this repository and licensed under the MIT License.
+
+The remaining icon artwork and service names in this repository were collected from Huawei
+Cloud public product pages and from the upstream huaweicloud-latam/drawio-libraries
+project. They are redistributed here solely for architecture-diagram
+interoperability (for example, use within draw.io and compatible tools).
+
+No claim of ownership over the artwork or service names is made, and this project
+is not affiliated with, sponsored by, or officially endorsed by Huawei.
+
+Huawei Cloud and the various service names are trademarks of Huawei Technologies
+Co., Ltd. All other trademarks are the property of their respective owners.
