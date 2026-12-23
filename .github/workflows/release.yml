@@ -1,0 +1,47 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # links.py --check needs tags for `git describe`
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run all drift checks
+        run: |
+          python tools/build.py --check
+          python tools/services.py --check
+          python tools/render-groups.py --check
+          python tools/links.py --repo wallacelw/drawio-libraries --check
+
+      - name: Smoke-test the PowerShell installer twins
+        run: pwsh -NoProfile -File tools/test-installer.ps1 -Ref "${{ github.sha }}"
+
+      - name: Pack release assets
+        run: |
+          mkdir -p dist
+          cp libraries/*.xml dist/
+          cd dist && zip ../drawio-libraries-${{ github.ref_name }}.zip *.xml && cd ..
+          ls -la dist/ *.zip
+
+      - name: Create GitHub release with assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ github.ref_name }}" \
+            --title "drawio-libraries ${{ github.ref_name }}" \
+            --generate-notes \
+            dist/*.xml "drawio-libraries-${{ github.ref_name }}.zip"

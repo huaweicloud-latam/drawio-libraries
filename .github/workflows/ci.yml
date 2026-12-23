@@ -1,0 +1,151 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # links.py --check needs tags for `git describe`
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild libraries and check for drift
+        run: python tools/build.py --check
+
+      - name: Regenerate service catalog and check for drift
+        run: python tools/services.py --check
+
+      - name: Regenerate group renderings and check for drift
+        run: python tools/render-groups.py --check
+
+      - name: Check README install links against links.py
+        run: python tools/links.py --repo wallacelw/drawio-libraries --check
+
+      - name: Smoke-test the PowerShell installer twins
+        run: pwsh -NoProfile -File tools/test-installer.ps1 -Ref "${{ github.sha }}"
+
+      - name: Lint the agent-doc templates
+        run: |
+          python - <<'EOF'
+          import base64, glob, os, re, sys
+          failures = []
+
+          # --- agents/agents-section.md + agents/README.md ----------------------
+          for name in ("agents/agents-section.md", "agents/README.md"):
+              raw = open(name, "rb").read()
+              if any(b > 127 for b in raw):
+                  failures.append(f"{name}: not ASCII-only (byte parity across twins)")
+              if raw.startswith(b"\xef\xbb\xbf"):
+                  failures.append(f"{name}: has a UTF-8 BOM")
+              if b"\r" in raw:
+                  failures.append(f"{name}: contains CR (must be LF-only)")
+              if not (raw.endswith(b"\n") and not raw.endswith(b"\n\n")):
+                  failures.append(f"{name}: must end with exactly one LF")
+              if not raw:
+                  failures.append(f"{name}: empty")
+
+          sec = open("agents/agents-section.md", encoding="utf-8").read()
+          lines = sec.split("\n")
+          AG_BEGIN, AG_END = "<!-- hwc-shapes:begin -->", "<!-- hwc-shapes:end -->"
+          if lines[0] != AG_BEGIN or lines[-2] != AG_END:
+              failures.append("agents-section.md: first/last line must be the markers")
+          if sec.count(AG_BEGIN) != 1 or sec.count(AG_END) != 1:
+              failures.append("agents-section.md: exactly one marker pair required")
+          # the markers must equal the scripts' constants
+          for script in ("tools/install-shapes.sh", "tools/install-shapes.ps1"):
+              body = open(script, encoding="utf-8").read()
+              if AG_BEGIN not in body or AG_END not in body:
+                  failures.append(f"{script}: AG_BEGIN/AG_END constants missing or changed")
+          # placeholder discipline
+          n_dir = sec.count("{{DIR}}")
+          if n_dir < 1:
+              failures.append("agents-section.md: no {{DIR}} placeholder")
+          readme = open("agents/README.md", encoding="utf-8").read()
+          if "{{DIR}}" in readme or "{{REF}}" in readme:
+              failures.append("agents/README.md: must not contain placeholders (relative paths only)")
+          # style examples must be marker-less: a ';base64' inside a style
+          # value renders a blank icon (draw.io splits styles on ';')
+          for sm in re.finditer(r'style="([^"]*)"', sec + readme):
+              if re.search(r"image=data:image/svg\+xml[^;]*;base64", sm.group(1)):
+                  failures.append("style example uses ';base64' inside a style value (renders blank)")
+
+          # --- the worked example must carry REAL icon bytes --------------------
+          user = open("src/icons/General/User.svg", "rb").read()
+          want = base64.b64encode(user).decode("ascii")
+          if f"data:image/svg+xml,{want}" not in readme:
+              failures.append("agents/README.md: worked example base64 != base64(src/icons/General/User.svg)")
+          # every marker-less data URI in the README must decode to valid SVG
+          import xml.etree.ElementTree as ET
+          for b64 in re.findall(r"data:image/svg+xml,([A-Za-z0-9+/=]+)", readme):
+              try:
+                  ET.fromstring(base64.b64decode(b64, validate=True))
+              except Exception as err:
+                  failures.append(f"agents/README.md: example data URI does not decode to SVG ({err})")
+
+          # --- the README's inventories must match the catalog ------------------
+          cats = sorted(os.listdir("src/icons"))
+          listed = re.search(r"Categories: (.+?)\.\n\n", readme, re.S)
+          listed = re.sub(r"\s+", " ", listed.group(1)).strip().rstrip(".") if listed else ""
+          if listed != ", ".join(cats):
+              failures.append(f"agents/README.md: category list drifts from src/icons/ ({listed!r})")
+          groups = sorted(os.path.splitext(f)[0] for f in os.listdir("src/groups") if f.endswith(".xml"))
+          for g in groups:
+              if g not in readme:
+                  failures.append(f"agents/README.md: group inventory is missing '{g}'")
+
+          if failures:
+              print("\n".join(failures), file=sys.stderr)
+              sys.exit(1)
+          print(f"Agent-doc templates OK ({{DIR}} x{n_dir}, {len(groups)} groups, {len(cats)} categories).")
+          EOF
+
+      - name: Validate library XML files
+        run: |
+          python - <<'EOF'
+          import base64, glob, json, sys, urllib.parse, zlib
+          import xml.etree.ElementTree as ET
+          failures = []
+          for path in sorted(glob.glob("libraries/*.xml")):
+              raw = open(path, encoding="utf-8").read().strip()
+              if not (raw.startswith("<mxlibrary>") and raw.endswith("</mxlibrary>")):
+                  failures.append(f"{path}: missing <mxlibrary> wrapper")
+                  continue
+              try:
+                  entries = json.loads(raw[len("<mxlibrary>"):-len("</mxlibrary>")])
+              except json.JSONDecodeError as e:
+                  failures.append(f"{path}: invalid JSON ({e})")
+                  continue
+              titles = [e.get("title", "") for e in entries]
+              dupes = {t for t in titles if titles.count(t) > 1}
+              if dupes:
+                  failures.append(f"{path}: duplicate titles {sorted(dupes)}")
+              for e in entries:
+                  if "xml" in e:
+                      # draw.io library format: base64(raw-deflate(urlencode(model)))
+                      # — the inverse of draw.io's Graph.decompress
+                      try:
+                          blob = base64.b64decode(e["xml"], validate=True)
+                          model = urllib.parse.unquote(zlib.decompress(blob, -15).decode("utf-8"))
+                          ET.fromstring(model)
+                      except Exception as err:
+                          failures.append(f"{path}: group '{e.get('title')}': malformed mxGraphModel ({err})")
+                  elif "data" in e:
+                      if not e["data"].startswith("data:image/svg+xml;base64,"):
+                          failures.append(f"{path}: icon '{e.get('title')}': not a base64 SVG data URI")
+                  else:
+                      failures.append(f"{path}: entry '{e.get('title')}': no data or xml field")
+              print(f"{path}: {len(entries)} entries OK")
+          if failures:
+              print("\n".join(failures), file=sys.stderr)
+              sys.exit(1)
+          print("All libraries valid.")
+          EOF
